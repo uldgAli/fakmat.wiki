@@ -52,4 +52,4 @@ python examples/read_image.py /path/to/your/photo.jpg
 python examples/read_crop.py crop1.jpg crop2.jpg crop3.jpg
 ```
 
-Next: [Using the Model](Using-the-Model) shows how to call FAKMAT from your own code.
+Next: [Using the Model](https://github.com/uldgAli/fakmat/wiki/Using-the-Model) shows how to call FAKMAT from your own code.

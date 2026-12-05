@@ -4,21 +4,21 @@
 
 FAKMAT is a license plate reader (OCR model) fine-tuned on real parking-gate traffic. It is a small ONNX model (5.3 MB) that reads a cropped plate image in about 10 ms on a normal CPU, and reads **97.3%** of the plates in our human-checked exam exactly right.
 
-It runs every day at the entry and exit gates of a university campus in Istanbul, on ordinary IP cameras and a CPU-only server. Today it is trained on **Turkish plates**. The model underneath supports many countries, and FAKMAT will grow to read many more plate types (see the [Roadmap](Roadmap)).
+It runs every day at the entry and exit gates of a university campus in Istanbul, on ordinary IP cameras and a CPU-only server. Today it is trained on **Turkish plates**. The model underneath supports many countries, and FAKMAT will grow to read many more plate types (see the [Roadmap](https://github.com/uldgAli/fakmat/wiki/Roadmap)).
 
 ## Start here
 
 | If you want to… | Read |
 |---|---|
-| Read your first plate in two minutes | [Quick Start](Quick-Start) |
-| Install it properly (Linux, Windows, macOS, GPU, Docker) | [Installation](Installation) |
-| Put it in your own code, or run it without Python libraries | [Using the Model](Using-the-Model) |
-| Know exactly what the model is, and what it is not | [Model Card](Model-Card) |
-| See how it was trained, step by step | [How FAKMAT Was Built](How-FAKMAT-Was-Built) |
-| Check the numbers | [Evaluation](Evaluation) |
-| Train it further on your own plates | [Fine-Tuning](Fine-Tuning) |
-| Know what comes next | [Roadmap](Roadmap) |
-| Get a quick answer | [FAQ](FAQ) |
+| Read your first plate in two minutes | [Quick Start](https://github.com/uldgAli/fakmat/wiki/Quick-Start) |
+| Install it properly (Linux, Windows, macOS, GPU, Docker) | [Installation](https://github.com/uldgAli/fakmat/wiki/Installation) |
+| Put it in your own code, or run it without Python libraries | [Using the Model](https://github.com/uldgAli/fakmat/wiki/Using-the-Model) |
+| Know exactly what the model is, and what it is not | [Model Card](https://github.com/uldgAli/fakmat/wiki/Model-Card) |
+| See how it was trained, step by step | [How FAKMAT Was Built](https://github.com/uldgAli/fakmat/wiki/How-FAKMAT-Was-Built) |
+| Check the numbers | [Evaluation](https://github.com/uldgAli/fakmat/wiki/Evaluation) |
+| Train it further on your own plates | [Fine-Tuning](https://github.com/uldgAli/fakmat/wiki/Fine-Tuning) |
+| Know what comes next | [Roadmap](https://github.com/uldgAli/fakmat/wiki/Roadmap) |
+| Get a quick answer | [FAQ](https://github.com/uldgAli/fakmat/wiki/FAQ) |
 
 ## What you get
 

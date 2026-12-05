@@ -63,8 +63,8 @@ KERAS_BACKEND=tensorflow fast-plate-ocr export \
 
 ## 5. Compare before you switch
 
-Never replace a working model because the training log looks good. Grade both on the same hand-checked test set (see [Evaluation](Evaluation#reproducing-on-your-data)) and keep the new one only if it reads more plates correctly. All 14 of our nightly candidates since v1.2 failed this check, some by only one plate.
+Never replace a working model because the training log looks good. Grade both on the same hand-checked test set (see [Evaluation](https://github.com/uldgAli/fakmat/wiki/Evaluation#reproducing-on-your-data)) and keep the new one only if it reads more plates correctly. All 14 of our nightly candidates since v1.2 failed this check, some by only one plate.
 
 ## Sharing back
 
-Results on other plate formats, and labeled data you are allowed to share, help FAKMAT grow. See [Roadmap](Roadmap).
+Results on other plate formats, and labeled data you are allowed to share, help FAKMAT grow. See [Roadmap](https://github.com/uldgAli/fakmat/wiki/Roadmap).

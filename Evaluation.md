@@ -36,7 +36,7 @@ We have not published a per-crop breakdown of the 16 remaining errors. On our ca
 - **Motion blur** at night with long exposure.
 - **Look-alike characters** when the image is poor: `0`/`O`/`D`, `8`/`B`, `1`/`I`.
 
-In a live system most of these are fixed by reading several frames of the same car and combining them; see [Using the Model](Using-the-Model#deciding-when-to-trust-a-reading).
+In a live system most of these are fixed by reading several frames of the same car and combining them; see [Using the Model](https://github.com/uldgAli/fakmat/wiki/Using-the-Model#deciding-when-to-trust-a-reading).
 
 ## Reproducing on your data
 

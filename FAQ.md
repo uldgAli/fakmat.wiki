@@ -1,8 +1,8 @@
 **What does FAKMAT do?**
-It reads the text on a cropped license plate image. It does not find plates in a photo; pair it with a plate detector (see [Using the Model](Using-the-Model)).
+It reads the text on a cropped license plate image. It does not find plates in a photo; pair it with a plate detector (see [Using the Model](https://github.com/uldgAli/fakmat/wiki/Using-the-Model)).
 
 **Which plates does it support?**
-Turkish plates. Other formats may partly work, but they are not tested. Multi-format support is on the [Roadmap](Roadmap).
+Turkish plates. Other formats may partly work, but they are not tested. Multi-format support is on the [Roadmap](https://github.com/uldgAli/fakmat/wiki/Roadmap).
 
 **Do I need a GPU?**
 No. It reads a crop in about 10 ms on a desktop CPU.

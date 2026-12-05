@@ -96,4 +96,4 @@ docker run --rm -v "$PWD/examples/samples:/data" fakmat /data/plate-34DMO101.jpg
 | `no plate found` | The plate is too small or too dark. Try a larger image, or crop it yourself and use `read_crop.py` |
 | `ModuleNotFoundError: yaml` | `pip install pyyaml` |
 | The detector download fails | `read_image.py` needs internet on its first run. Run it once on a connected machine, or use your own detector |
-| Wrong characters on non-Turkish plates | Expected for now: see [Roadmap](Roadmap) |
+| Wrong characters on non-Turkish plates | Expected for now: see [Roadmap](https://github.com/uldgAli/fakmat/wiki/Roadmap) |
