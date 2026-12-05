@@ -1,5 +1,3 @@
-# Quick Start
-
 You need Python 3.12 or newer and `git`. No GPU is needed.
 
 ## 1. Get the model

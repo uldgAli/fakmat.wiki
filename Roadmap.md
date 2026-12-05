@@ -1,5 +1,3 @@
-# Roadmap
-
 FAKMAT is trained on Turkish plates today. That is where our cameras are. The goal is a reader that handles **many plate types** with the same small, CPU-friendly model.
 
 ## Now: v1.2

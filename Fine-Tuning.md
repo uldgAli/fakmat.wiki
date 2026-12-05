@@ -1,5 +1,3 @@
-# Fine-Tuning on Your Own Plates
-
 FAKMAT is a regular fast-plate-ocr model, so you can continue training it on your own cameras or on another country's plates. The model card's GPL-3.0 license applies to the weights you produce.
 
 ## What you need

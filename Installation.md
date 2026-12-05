@@ -1,5 +1,3 @@
-# Installation
-
 FAKMAT is a single ONNX file plus a small YAML file. Anything that can run ONNX models can run it. The easiest route is Python with the `fast-plate-ocr` library, which handles resizing and decoding for you.
 
 ## Requirements

@@ -1,5 +1,3 @@
-# Using the Model
-
 ## The two-stage pipeline
 
 FAKMAT reads plates; it does not find them. A complete reader has two stages:

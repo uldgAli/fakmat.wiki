@@ -1,5 +1,3 @@
-# Evaluation
-
 ## The exam
 
 - **582 plate crops** from our gate cameras, day and night.

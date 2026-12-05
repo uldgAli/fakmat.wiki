@@ -1,5 +1,3 @@
-# How FAKMAT Was Built
-
 This page tells the whole story: where we started, how the data was labeled without leaking test plates into training, how the model was trained, and how it keeps learning without ever getting worse.
 
 ```mermaid

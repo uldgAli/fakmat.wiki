@@ -1,5 +1,3 @@
-# FAQ
-
 **What does FAKMAT do?**
 It reads the text on a cropped license plate image. It does not find plates in a photo; pair it with a plate detector (see [Using the Model](Using-the-Model)).
 
